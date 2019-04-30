@@ -1,7 +1,7 @@
 # Scalaの学習
 
 https://dwango.github.io/scala_text/
-
+より
 ## Scalaとは
 
 - オブジェクト指向プログラミングと関数型プログラミングの統合
